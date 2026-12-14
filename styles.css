@@ -20,3 +20,39 @@
 .drinks-note{font-size:9px;line-height:1.7;color:#9eafa8;margin:17px 0 0}
 @media(max-width:900px){.drinks-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:680px){.drinks-menu{width:86%;padding-top:58px}.drinks-heading{display:block}.drinks-heading h2{font-size:42px}.drinks-heading>p:last-child{margin-top:20px}.drinks-grid{grid-template-columns:1fr;gap:11px}.drink-card{padding:22px 19px}.drink-card li{font-size:11px}.drink-card li b{font-size:11px}}
+
+/* Menu pizzeria completo */
+.pizza-menu-section{background:var(--paper);padding:100px max(7.2%,calc((100% - 1120px)/2)) 110px}
+.pizza-menu-intro{max-width:620px;margin:0 auto 38px;text-align:center}
+.pizza-menu-intro .eyebrow{justify-content:center}
+.pizza-menu-intro h2{font:500 clamp(44px,5vw,66px)/1.08 var(--serif);letter-spacing:-1.5px;margin:0;color:var(--deep)}
+.pizza-menu-intro h2 em{color:var(--rust)}
+.pizza-menu-intro>p:last-child{font-size:12px;line-height:1.8;color:var(--muted);margin:18px 0 0}
+.pizza-menu-nav{display:flex;justify-content:center;flex-wrap:wrap;gap:9px;margin:0 auto 55px}
+.pizza-menu-nav a{padding:10px 15px;border:1px solid #d8d1c5;color:var(--ink);font-size:9px;font-weight:700;text-decoration:none;transition:background .2s,color .2s,border-color .2s}
+.pizza-menu-nav a:hover{background:var(--deep);border-color:var(--deep);color:#fff}
+.pizza-category{max-width:1120px;margin:0 auto 54px;scroll-margin-top:110px}
+.pizza-category-heading{display:flex;align-items:center;gap:15px;margin-bottom:18px}
+.pizza-category-heading>span{font-size:9px;letter-spacing:1.5px;color:var(--rust);font-weight:700}
+.pizza-category-heading h3{font:500 30px var(--serif);color:var(--deep);margin:0;white-space:nowrap}
+.pizza-category-heading i{height:1px;background:#d9d2c6;flex:1}
+.pizza-items{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:34px}
+.pizza-item{padding:15px 0 14px;border-bottom:1px solid #e6e0d6;break-inside:avoid}
+.pizza-item-top{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+.pizza-item h4{font:600 14px var(--sans);color:var(--ink);margin:0}
+.pizza-item-top>b{font:600 13px var(--sans);color:var(--rust);white-space:nowrap}
+.pizza-item>p{font-size:10px;line-height:1.65;color:#7a817c;margin:6px 0 0}
+.seasonal-tag{display:inline-block;margin-left:5px;color:#986a45;font-size:8px;font-family:var(--sans);font-weight:600;letter-spacing:.3px;white-space:nowrap}
+.pizza-menu-footnote{max-width:1120px;margin:0 auto;color:#85877e;font-size:9px;line-height:1.7;border-top:1px solid #e0d9ce;padding-top:18px}
+@media(max-width:680px){
+ .pizza-menu-section{padding:75px 7% 80px}
+ .pizza-menu-intro{margin-bottom:28px}
+ .pizza-menu-nav{justify-content:flex-start;gap:7px;margin-bottom:38px}
+ .pizza-menu-nav a{font-size:9px;padding:9px 11px}
+ .pizza-category{margin-bottom:42px}
+ .pizza-category-heading h3{font-size:25px}
+ .pizza-items{grid-template-columns:1fr;column-gap:0}
+ .pizza-item{padding:14px 0}
+ .pizza-item h4{font-size:13px}
+ .pizza-item>p{font-size:10px}
+}
