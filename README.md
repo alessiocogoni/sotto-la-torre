@@ -26,8 +26,8 @@ Il progetto usa la base `/sotto-la-torre/`. In GitHub, impostare **Settings → 
 - La carta del ristorante (antipasti, primi, secondi, contorni e menu bambini) è predisposta ma deve essere completata con i piatti e i prezzi ufficiali.
 - Prezzi e ingredienti di pizze e bevande devono essere confermati dal titolare.
 - Telefono, WhatsApp, orari e giorni di apertura non sono ancora confermati.
-- Sostituire le immagini illustrative con fotografie autorizzate del locale e dei piatti.
+- Verificare di avere l'autorizzazione all'uso delle fotografie del locale e dei piatti (autore e persone riconoscibili).
 - Completare privacy e cookie policy in base agli strumenti effettivamente installati.
 
 ## Crediti
-La foto della Torre di Su Loi è attribuita a Gianni Careddu su Wikimedia Commons, licenza CC BY-SA 4.0. Le immagini di cucina e ambiente sono illustrative da Unsplash.
+La foto della Torre di Su Loi è attribuita a Gianni Careddu su Wikimedia Commons, licenza CC BY-SA 4.0.

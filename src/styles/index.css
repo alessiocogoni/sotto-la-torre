@@ -197,3 +197,14 @@ button,a{-webkit-tap-highlight-color:transparent}
 .nav .nav-book{background:linear-gradient(120deg,#20b86a,#128c52);border:1px solid #159957;color:#fff}
 .nav .nav-book:hover{background:linear-gradient(120deg,#159957,#087443);color:#fff}
 @media(max-width:680px){.contact-actions{align-items:stretch}.contact-actions .btn{width:100%}}
+
+/* Due riquadri fotografici nella sezione cucina */
+.food-tiles{grid-template-columns:1.4fr 1fr}
+.food-tiles article:first-child{grid-row:auto;min-height:0}
+@media (max-width:1024px){.food-tiles article,.food-tiles article:first-child{height:390px}}
+@media (max-width:680px){.food-tiles{grid-template-columns:1fr}.food-tiles article,.food-tiles article:first-child{height:280px}}
+
+/* Logo accanto al nome */
+.brand-logo{width:46px;height:46px;flex:none;border-radius:10px;object-fit:cover}
+.footer .brand b{color:#fff}
+.footer-main>a:last-child{color:#fff}
