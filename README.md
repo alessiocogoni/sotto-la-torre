@@ -1,22 +1,33 @@
 # Sotto la Torre — Ristorante & Pizzeria
 
-Sito vetrina statico, realizzato in HTML, CSS e JavaScript, pronto per GitHub Pages.
+Sito vetrina realizzato con React e Vite, con identità visiva ispirata alla tradizione sarda.
 
-## File
-- `index.html`: struttura e contenuti
-- `styles.css`: identità visiva responsive
-- `script.js`: navigazione mobile e anno automatico
+## Avvio
+```bash
+npm install
+npm run dev
+```
+## Build
+```bash
+npm run build
+npm run preview
+```
+## Struttura
+- `src/App.jsx`: homepage e composizione delle sezioni
+- `src/components/`: componenti riutilizzabili
+- `src/data/menu.js`: carte pizze e bevande separate dalla grafica
+- `src/styles/index.css`: stile responsive
+- `.github/workflows/deploy.yml`: pubblicazione automatica su GitHub Pages
 
-## Da completare prima della pubblicazione definitiva
-- Inserire la carta del ristorante con nomi, descrizioni e prezzi esatti.
-- Inserire il menu pizzeria quando verrà consegnato.
-- Verificare con il titolare telefono, WhatsApp, orari, giorni di apertura e modalità di prenotazione.
-- Sostituire/integrare le foto illustrative con fotografie autorizzate del locale e dei piatti.
-- Completare e verificare privacy policy e cookie policy in base agli strumenti effettivamente installati.
+## Pubblicazione
+Il progetto usa la base `/sotto-la-torre/`. In GitHub, impostare **Settings → Pages → Build and deployment → GitHub Actions**. Il workflow costruisce Vite e pubblica `dist`.
 
-## Foto e attribuzioni
-La foto della Torre di Su Loi in copertina è di Gianni Careddu, da Wikimedia Commons, licenza [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). La pagina originale e l'attribuzione sono indicate nel footer del sito. Le altre fotografie sono immagini illustrative da Unsplash.
+## Da confermare prima della pubblicazione commerciale
+- La carta del ristorante (antipasti, primi, secondi, contorni e menu bambini) è predisposta ma deve essere completata con i piatti e i prezzi ufficiali.
+- Prezzi e ingredienti di pizze e bevande devono essere confermati dal titolare.
+- Telefono, WhatsApp, orari e giorni di apertura non sono ancora confermati.
+- Sostituire le immagini illustrative con fotografie autorizzate del locale e dei piatti.
+- Completare privacy e cookie policy in base agli strumenti effettivamente installati.
 
-## Pubblicazione GitHub Pages
-Nel repository aprire **Settings → Pages**, selezionare **Deploy from a branch**, scegliere il branch `main` e la cartella `/ (root)`, quindi salvare. Il sito sarà disponibile all'indirizzo:
-`https://alessiocogoni.github.io/sotto-la-torre/`
+## Crediti
+La foto della Torre di Su Loi è attribuita a Gianni Careddu su Wikimedia Commons, licenza CC BY-SA 4.0. Le immagini di cucina e ambiente sono illustrative da Unsplash.
