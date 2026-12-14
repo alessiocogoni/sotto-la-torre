@@ -25,7 +25,6 @@ Il progetto usa la base `/sotto-la-torre/`. In GitHub, impostare **Settings → 
 ## Da confermare prima della pubblicazione commerciale
 - La carta del ristorante (antipasti, primi, secondi, contorni e menu bambini) è predisposta ma deve essere completata con i piatti e i prezzi ufficiali.
 - Prezzi e ingredienti di pizze e bevande devono essere confermati dal titolare.
-- Telefono, WhatsApp, orari e giorni di apertura non sono ancora confermati.
 - Verificare di avere l'autorizzazione all'uso delle fotografie del locale e dei piatti (autore e persone riconoscibili).
 - Completare privacy e cookie policy in base agli strumenti effettivamente installati.
 
