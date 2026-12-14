@@ -26,6 +26,7 @@ export default function MenuSection({restaurantCategories, pizzaCategories, drin
           {isOpen && <div className="category-content">{category.items.length ? category.items.map(item => <div className="menu-row" key={item.name}><div><b>{item.name}</b>{item.description && <p>{item.description}</p>}{item.seasonal && <small className="seasonal-label">Solo in stagione</small>}</div><strong>{item.price}</strong></div>) : <p className="menu-pending">Questa sezione sarà completata con i piatti e i prezzi della carta ufficiale del ristorante.</p>}</div>}
         </article>;
       })}</div>
+      {activeMenu === 'ristorante' && <p className="menu-footnote">Coperto: <strong>2,50 €</strong> a persona.</p>}
     </div>
   </section>;
 }
