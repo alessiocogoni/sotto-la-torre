@@ -29,4 +29,4 @@ Il progetto usa la base `/sotto-la-torre/`. In GitHub, impostare **Settings → 
 - Completare privacy e cookie policy in base agli strumenti effettivamente installati.
 
 ## Crediti
-La foto della Torre di Su Loi è attribuita a Gianni Careddu su Wikimedia Commons, licenza CC BY-SA 4.0.
+Logo e fotografie forniti per Sotto la Torre.

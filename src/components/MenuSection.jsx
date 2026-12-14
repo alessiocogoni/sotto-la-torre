@@ -13,7 +13,7 @@ export default function MenuSection({restaurantCategories, pizzaCategories, drin
   const activeTab = menuTabs.find(tab => tab.id === activeMenu);
   const selectMenu = id => { setActiveMenu(id); setActiveCategory(null); };
   return <section className="compact-menu" id="menu">
-    <div className="compact-menu-head"><span className="kicker">SOTTO LA TORRE · LA CARTA</span><h2>Il nostro <em>menu.</em></h2><p>Scegli cosa vuoi scoprire. Apri soltanto la sezione che ti interessa.</p></div>
+    <div className="compact-menu-head"><h2>I nostri menu</h2><p>Scopri la carta del ristorante, le pizze e le bevande.<br/>Da dove vuoi cominciare?</p></div>
     <div className="menu-tabs" role="tablist" aria-label="Sezioni del menu">
       {menuTabs.map(tab => <button key={tab.id} type="button" role="tab" aria-selected={activeMenu === tab.id} className={activeMenu === tab.id ? 'menu-tab active' : 'menu-tab'} onClick={() => selectMenu(tab.id)}><span>{tab.label}</span><small>{tab.note}</small></button>)}
     </div>
