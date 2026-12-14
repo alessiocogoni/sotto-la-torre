@@ -241,3 +241,4 @@ button,a{-webkit-tap-highlight-color:transparent}
 .social-facebook{background:#1877f2}
 .social-tiktok{background:#010101}
 @media (max-width:680px){.footer-social{flex-direction:column;gap:10px;padding:0 7%}.footer-social .social{width:100%}}
+.footer .footer-social{margin-top:32px}
