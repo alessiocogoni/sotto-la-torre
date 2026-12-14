@@ -208,3 +208,27 @@ button,a{-webkit-tap-highlight-color:transparent}
 .brand-logo{width:46px;height:46px;flex:none;border-radius:10px;object-fit:cover}
 .footer .brand b{color:#fff}
 .footer-main>a:last-child{color:#fff}
+
+/* Copertina: se la foto della torre non si carica, resta visibile la foto del locale */
+.hero{background-image:var(--hero-image),var(--hero-backup)}
+@media (max-width:680px){.hero{background-image:var(--hero-image-small),var(--hero-backup)}}
+
+/* Foto a colori pieni */
+.food-tiles img{opacity:1}
+
+/* Bottoni pieni */
+.btn,.nav-book,.hero-link,.footer-main>a:last-child{display:inline-flex;align-items:center;justify-content:center;text-align:center;min-height:48px;font-weight:700;letter-spacing:.4px}
+.hero-link{background:#1d6f99;border:1px solid #1d6f99;color:#fff;padding:13px 22px;box-shadow:0 8px 22px rgba(5,38,61,.22)}
+.hero-link:hover{background:#175a7d}
+.footer-main>a:last-child{background:#fff;border-color:#fff;color:#123f60;padding:11px 20px}
+.footer-main>a:last-child:hover{background:#dceffa}
+.menu-tab{background:#d5eaf6;border-color:#d5eaf6;color:#123f60}
+.menu-tab:hover{background:#c2e0f2;border-color:#c2e0f2}
+.menu-tab.active:hover{background:linear-gradient(125deg,#174f73,#247fa8);border-color:#247fa8}
+.menu-tab small{color:inherit}
+@media (max-width:860px){.mobile-toggle{background:#174b70;border-color:#174b70}.mobile-toggle span{background:#fff}}
+@media (max-width:680px){
+  .hero-actions{flex-direction:column;align-items:stretch;max-width:340px}
+  .hero-actions .btn,.hero-actions .hero-link{width:100%;font-size:12px}
+  .contact-actions .btn{font-size:12px;min-height:52px}
+}
