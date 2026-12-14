@@ -188,3 +188,12 @@ button,a{-webkit-tap-highlight-color:transparent}
 @media (hover:none){
   .nav a:hover,.menu-tab:hover,.category-toggle:hover{transform:none}
 }
+
+
+/* Pulsanti di prenotazione WhatsApp */
+.contact-actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.btn-whatsapp{background:linear-gradient(120deg,#20b86a,#128c52);color:#fff;box-shadow:0 8px 22px rgba(18,140,82,.18)}
+.btn-whatsapp:hover{background:linear-gradient(120deg,#159957,#087443)}
+.nav .nav-book{background:linear-gradient(120deg,#20b86a,#128c52);border:1px solid #159957;color:#fff}
+.nav .nav-book:hover{background:linear-gradient(120deg,#159957,#087443);color:#fff}
+@media(max-width:680px){.contact-actions{align-items:stretch}.contact-actions .btn{width:100%}}
