@@ -563,4 +563,191 @@ export const drinksCategories = [
     ]
   }
 ];
-export const restaurantMenu = ["Antipasti di mare","Antipasti di terra","Primi piatti","Secondi piatti","Crudité","Contorni","Menu bambini"].map(name=>({name,items:[]}));
+export const restaurantMenu = [
+  {
+    "name": "Antipasti di mare",
+    "items": [
+      {
+        "name": "Insalata di mare",
+        "price": "16,00 €"
+      },
+      {
+        "name": "Insalata di polpo",
+        "price": "16,00 €"
+      },
+      {
+        "name": "Moscardini alla diavola",
+        "price": "14,00 €"
+      },
+      {
+        "name": "Zuppa di cozze",
+        "price": "14,00 €"
+      },
+      {
+        "name": "Impepata di cozze e arselle",
+        "price": "18,00 €"
+      },
+      {
+        "name": "Gianchetti fritti",
+        "price": "12,00 €"
+      },
+      {
+        "name": "Burrida alla Cagliaritana",
+        "price": "14,00 €"
+      },
+      {
+        "name": "Insalata di bottarga",
+        "price": "15,00 €"
+      }
+    ]
+  },
+  {
+    "name": "Antipasti di terra",
+    "items": [
+      {
+        "name": "Pecorino arrosto",
+        "price": "12,00 €"
+      },
+      {
+        "name": "Tagliere del pastore x1",
+        "price": "15,00 €"
+      },
+      {
+        "name": "Tagliere del pastore x2",
+        "price": "27,00 €"
+      }
+    ]
+  },
+  {
+    "name": "Primi di mare",
+    "items": [
+      {
+        "name": "Linguine all'astice x2p",
+        "price": "65,00 €"
+      },
+      {
+        "name": "Linguine al granchione x2p",
+        "price": "45,00 €"
+      },
+      {
+        "name": "Spaghetti arselle",
+        "price": "18,00 €"
+      },
+      {
+        "name": "Fregola alla pescatora",
+        "price": "18,00 €"
+      }
+    ]
+  },
+  {
+    "name": "Primi di terra",
+    "items": [
+      {
+        "name": "Malloreddus alla campidanese",
+        "price": "13,00 €"
+      },
+      {
+        "name": "Culurgiones al pomodoro",
+        "price": "13,00 €"
+      }
+    ]
+  },
+  {
+    "name": "Secondi di mare",
+    "items": [
+      {
+        "name": "Astice alla catalana",
+        "price": "50,00 €"
+      },
+      {
+        "name": "Calamari fritti",
+        "price": "18,00 €"
+      },
+      {
+        "name": "Fritto misto",
+        "price": "18,00 €"
+      },
+      {
+        "name": "Spigola / Orata arrosto",
+        "price": "16,00 €"
+      },
+      {
+        "name": "Seppia arrosto",
+        "price": "16,00 €"
+      },
+      {
+        "name": "Grigliata di pesce x1",
+        "price": "24,00 €"
+      },
+      {
+        "name": "Grigliata di pesce x2",
+        "price": "46,00 €"
+      }
+    ]
+  },
+  {
+    "name": "Secondi di terra",
+    "items": [
+      {
+        "name": "Bistecca di cavallo + contorno",
+        "price": "20,00 €"
+      },
+      {
+        "name": "Bistecca di manzo + contorno",
+        "price": "20,00 €"
+      },
+      {
+        "name": "Tagliata rucola e grana",
+        "price": "20,00 €"
+      }
+    ]
+  },
+  {
+    "name": "Crudité di mare",
+    "items": [
+      {
+        "name": "Ostriche al pezzo",
+        "price": "3,50 €"
+      },
+      {
+        "name": "Scampi al pezzo",
+        "price": "5,00 €"
+      },
+      {
+        "name": "Gamberi rossi",
+        "price": "5,00 €"
+      }
+    ]
+  },
+  {
+    "name": "Contorni",
+    "items": [
+      {
+        "name": "Patate al forno",
+        "price": "6,00 €"
+      },
+      {
+        "name": "Patatine fritte",
+        "price": "6,00 €"
+      },
+      {
+        "name": "Verdure grigliate",
+        "price": "6,00 €"
+      },
+      {
+        "name": "Insalata mista",
+        "price": "6,00 €"
+      }
+    ]
+  },
+  {
+    "name": "Menù bimbo",
+    "items": [
+      {
+        "name": "Menù bimbo",
+        "price": "13,00 €",
+        "description": "Pennette al sugo o in bianco, cotoletta o hamburger, patatine fritte."
+      }
+    ]
+  }
+];
