@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react';
 import Header from './components/Header.jsx';
 import MenuSection from './components/MenuSection.jsx';
 import { pizzaCategories, drinksCategories, restaurantMenu } from './data/menu.js';
+import torre from './assets/torre-al-tramonto.webp';
 import veranda from './assets/veranda-di-sera.webp';
 import antipastiMare from './assets/tavola-antipasti-di-mare.jpg';
 import tagliere from './assets/tagliere-salumi-formaggi.jpg';
@@ -11,7 +12,7 @@ const mapUrl='https://www.google.com/maps?q=Ristorante%20Sotto%20La%20Torre%2C%2
 const openingHours=[['Lunedì','Chiuso'],['Martedì','8:00 - 00:00'],['Mercoledì','8:00 - 00:00'],['Giovedì','8:00 - 00:00'],['Venerdì','8:00 - 00:00'],['Sabato','8:00 - 00:00'],['Domenica','9:00 - 00:00']];
 const logo=`${import.meta.env.BASE_URL}apple-touch-icon.png`;
 const slides=[
- {src:antipastiMare,alt:'Tavola apparecchiata con antipasti di mare',title:'Il mare di Sardegna, portato a tavola'},
+ {src:torre,pos:'68% center',alt:'La Torre di Su Loi al tramonto, affacciata sul mare',title:'Il mare di Sardegna, portato a tavola'},
  {src:veranda,alt:'La veranda di Sotto la Torre illuminata di sera',title:'Le sere in veranda, ai piedi della Torre'}
 ];
 const blocks=[
@@ -27,7 +28,7 @@ function Slider(){
   return ()=>clearTimeout(timer);
  },[current]);
  return <section className="slider" aria-label="In evidenza">
-  {slides.map((slide,i)=><img key={slide.src} className={i===current?'slide active':'slide'} src={slide.src} alt={i===current?slide.alt:''}/>)}
+  {slides.map((slide,i)=><img key={slide.src} className={i===current?'slide active':'slide'} src={slide.src} style={{objectPosition:slide.pos}} alt={i===current?slide.alt:''}/>)}
   <div className="slider-content"><img src={logo} alt=""/><span>Sotto la Torre</span><h1>{slides[current].title}</h1></div>
   <div className="slider-dots">{slides.map((slide,i)=><button key={slide.src} type="button" className={i===current?'active':''} aria-label={`Mostra foto ${i+1}`} onClick={()=>setCurrent(i)}/>)}</div>
   <a className="slider-down" href="#storia" aria-label="Scorri alla storia"/>
